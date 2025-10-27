@@ -1,0 +1,65 @@
+1. Data Source (Raw Tables)
+Users: demographics → income_bracket, household_size, city
+
+
+Transactions: each purchase → amount, merchant_category, timestamp
+
+
+Merchants: metadata → category, average_spend, location
+
+
+
+🔹 2. Data Aggregation
+At user-device level (local):
+Aggregate spending per month per category
+
+
+Compute peer group averages (from federated global stats)
+
+
+Create derived features like:
+
+
+avg_monthly_spend_category
+
+
+peer_avg_spend_category
+
+
+previous_month_diff_percent
+
+
+seasonality_factor (month index)
+
+
+
+🔹 3. Feature Set (X)
+X=[income_bracket,household_size,city,merchant_category,avg_monthly_spend,peer_avg_spend,seasonality_factor,previous_month_diff]X = [income\_bracket, household\_size, city, merchant\_category, avg\_monthly\_spend, peer\_avg\_spend, seasonality\_factor, previous\_month\_diff]X=[income_bracket,household_size,city,merchant_category,avg_monthly_spend,peer_avg_spend,seasonality_factor,previous_month_diff]
+(All encoded numerically)
+
+🔹 4. Target (Y)
+Y=spending_difference_percent=user_spend−peer_avg_spendpeer_avg_spendY = spending\_difference\_percent = \frac{user\_spend - peer\_avg\_spend}{peer\_avg\_spend}Y=spending_difference_percent=peer_avg_spenduser_spend−peer_avg_spend​
+This represents how much higher/lower a user spends than similar peers.
+
+🔹 5. Model Training
+Each device trains a local regression/neural model:
+Y^=fW(X)\hat{Y} = f_W(X)Y^=fW​(X)
+Minimize:
+L=1N∑i(Yi−Yi^)2L = \frac{1}{N}\sum_i (Y_i - \hat{Y_i})^2L=N1​i∑​(Yi​−Yi​^​)2
+🔹 6. Federated Learning Loop
+Each device → trains locally → sends weight updates (ΔW) to central server.
+
+
+Server → performs Federated Averaging (FedAvg):
+ Wglobal=1N∑iWiW_{global} = \frac{1}{N}\sum_i W_iWglobal​=N1​i∑​Wi​
+Updated global weights are sent back to all devices.
+
+
+Devices update local models:
+ Wlocalt+1=WglobalW_{local}^{t+1} = W_{global}Wlocalt+1​=Wglobal​
+
+🔹 7. Inference (On-device Prediction)
+For each user:
+Y^=fWlocal(X)\widehat{Y} = f_{W_{local}}(X)Y=fWlocal​​(X)
+→ produces personalized insight like:
+“Your grocery spending is 18% higher than similar families in Bengaluru.”

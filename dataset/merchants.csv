@@ -1,0 +1,13 @@
+merchant_name,merchant_category,merchant_rating,avg_transaction_amount,city
+BigBasket,Groceries,4.62,2374,Hyderabad
+Swiggy,Dining,4.47,525,Hyderabad
+Zomato,Dining,4.77,1097,Pune
+Uber,Transport,4.49,2631,Chennai
+Ola,Transport,4.35,1259,Pune
+Apollo Pharmacy,Healthcare,3.64,1804,Chennai
+Myntra,Clothing,4.05,752,Pune
+Amazon,E-commerce,3.9,1115,Delhi
+Flipkart,E-commerce,3.87,958,Hyderabad
+Metro Fuel,Fuel,4.96,846,Bengaluru
+Reliance Smart,Groceries,4.09,1515,Chennai
+Croma,Electronics,4.84,316,Chennai

@@ -1,0 +1,501 @@
+transaction_id,user_id,transaction_date,amount,currency,merchant_name,payment_method,transaction_type,account_type,location_city,merchant_category
+TXN_000001,USER_0014,2025-10-01,454.84,INR,Flipkart,Wallet,Debit,Savings,Hyderabad,E-commerce
+TXN_000002,USER_0007,2025-10-05,2717.79,INR,Apollo Pharmacy,Debit Card,Debit,Savings,Chennai,Healthcare
+TXN_000003,USER_0003,2025-10-03,4424.41,INR,Reliance Smart,Credit Card,Debit,Savings,Chennai,Groceries
+TXN_000004,USER_0047,2025-09-21,504.29,INR,Amazon,Wallet,Debit,Savings,Delhi,E-commerce
+TXN_000005,USER_0023,2025-10-02,4140.12,INR,Swiggy,UPI,Debit,Credit Card,Hyderabad,Dining
+TXN_000006,USER_0046,2025-09-23,1853.23,INR,Croma,Debit Card,Debit,Savings,Chennai,Electronics
+TXN_000007,USER_0043,2025-10-03,1678.26,INR,Flipkart,UPI,Debit,Wallet,Hyderabad,E-commerce
+TXN_000008,USER_0047,2025-09-03,4889.59,INR,Ola,Wallet,Debit,Credit Card,Pune,Transport
+TXN_000009,USER_0045,2025-09-18,1084.21,INR,Myntra,Debit Card,Debit,Savings,Pune,Clothing
+TXN_000010,USER_0018,2025-09-25,3496.65,INR,Metro Fuel,Wallet,Debit,Wallet,Bengaluru,Fuel
+TXN_000011,USER_0038,2025-10-12,4125.06,INR,BigBasket,UPI,Debit,Credit Card,Hyderabad,Groceries
+TXN_000012,USER_0035,2025-10-01,301.8,INR,Metro Fuel,Debit Card,Debit,Wallet,Bengaluru,Fuel
+TXN_000013,USER_0015,2025-09-03,3384.89,INR,Ola,UPI,Debit,Savings,Pune,Transport
+TXN_000014,USER_0025,2025-10-10,4762.59,INR,Croma,Wallet,Debit,Savings,Chennai,Electronics
+TXN_000015,USER_0037,2025-09-24,708.68,INR,Metro Fuel,Wallet,Debit,Savings,Bengaluru,Fuel
+TXN_000016,USER_0028,2025-10-02,4491.48,INR,Swiggy,UPI,Debit,Savings,Hyderabad,Dining
+TXN_000017,USER_0010,2025-09-22,3014.41,INR,Croma,Debit Card,Debit,Credit Card,Chennai,Electronics
+TXN_000018,USER_0039,2025-09-23,3121.36,INR,Apollo Pharmacy,UPI,Debit,Credit Card,Chennai,Healthcare
+TXN_000019,USER_0017,2025-09-02,3103.43,INR,Reliance Smart,Wallet,Debit,Wallet,Chennai,Groceries
+TXN_000020,USER_0039,2025-09-27,1564.3,INR,BigBasket,UPI,Debit,Savings,Hyderabad,Groceries
+TXN_000021,USER_0022,2025-10-12,4682.49,INR,Zomato,Wallet,Debit,Wallet,Pune,Dining
+TXN_000022,USER_0026,2025-09-02,4742.02,INR,Ola,UPI,Debit,Credit Card,Pune,Transport
+TXN_000023,USER_0044,2025-09-26,3163.99,INR,Uber,Debit Card,Debit,Savings,Chennai,Transport
+TXN_000024,USER_0025,2025-09-17,3938.77,INR,Zomato,Debit Card,Debit,Savings,Pune,Dining
+TXN_000025,USER_0017,2025-10-10,3100.06,INR,Metro Fuel,UPI,Debit,Credit Card,Bengaluru,Fuel
+TXN_000026,USER_0013,2025-10-03,2473.55,INR,Ola,UPI,Debit,Credit Card,Pune,Transport
+TXN_000027,USER_0020,2025-09-09,3338.02,INR,Reliance Smart,Debit Card,Debit,Credit Card,Chennai,Groceries
+TXN_000028,USER_0025,2025-10-13,2809.71,INR,Amazon,Wallet,Debit,Credit Card,Delhi,E-commerce
+TXN_000029,USER_0004,2025-10-09,3027.63,INR,Reliance Smart,Debit Card,Debit,Credit Card,Chennai,Groceries
+TXN_000030,USER_0010,2025-09-29,3940.78,INR,Uber,Wallet,Debit,Savings,Chennai,Transport
+TXN_000031,USER_0003,2025-10-12,2456.43,INR,BigBasket,UPI,Debit,Credit Card,Hyderabad,Groceries
+TXN_000032,USER_0041,2025-09-26,299.7,INR,Reliance Smart,UPI,Debit,Savings,Chennai,Groceries
+TXN_000033,USER_0045,2025-10-05,903.6,INR,Myntra,Wallet,Debit,Savings,Pune,Clothing
+TXN_000034,USER_0018,2025-09-25,2249.18,INR,Amazon,UPI,Debit,Credit Card,Delhi,E-commerce
+TXN_000035,USER_0047,2025-09-24,3651.65,INR,Zomato,Wallet,Debit,Credit Card,Pune,Dining
+TXN_000036,USER_0036,2025-09-13,3007.07,INR,Apollo Pharmacy,Credit Card,Debit,Savings,Chennai,Healthcare
+TXN_000037,USER_0047,2025-09-07,3286.44,INR,Swiggy,Debit Card,Debit,Credit Card,Hyderabad,Dining
+TXN_000038,USER_0022,2025-10-06,2448.47,INR,Myntra,Credit Card,Debit,Credit Card,Pune,Clothing
+TXN_000039,USER_0034,2025-09-20,3117.14,INR,Amazon,Wallet,Debit,Credit Card,Delhi,E-commerce
+TXN_000040,USER_0047,2025-09-01,1712.19,INR,Apollo Pharmacy,Debit Card,Debit,Wallet,Chennai,Healthcare
+TXN_000041,USER_0008,2025-09-08,2403.89,INR,Apollo Pharmacy,Wallet,Debit,Savings,Chennai,Healthcare
+TXN_000042,USER_0040,2025-09-16,3746.97,INR,Ola,Debit Card,Debit,Wallet,Pune,Transport
+TXN_000043,USER_0049,2025-09-14,4371.98,INR,Amazon,Debit Card,Debit,Credit Card,Delhi,E-commerce
+TXN_000044,USER_0044,2025-09-12,2224.91,INR,BigBasket,Debit Card,Debit,Wallet,Hyderabad,Groceries
+TXN_000045,USER_0019,2025-09-23,313.94,INR,Metro Fuel,Debit Card,Debit,Credit Card,Bengaluru,Fuel
+TXN_000046,USER_0042,2025-09-15,892.2,INR,Uber,Wallet,Debit,Wallet,Chennai,Transport
+TXN_000047,USER_0041,2025-09-28,202.22,INR,Uber,Debit Card,Debit,Credit Card,Chennai,Transport
+TXN_000048,USER_0037,2025-10-04,3300.99,INR,Zomato,Debit Card,Debit,Wallet,Pune,Dining
+TXN_000049,USER_0006,2025-09-02,1728.34,INR,Zomato,Credit Card,Debit,Wallet,Pune,Dining
+TXN_000050,USER_0026,2025-10-02,2758.15,INR,Uber,UPI,Debit,Wallet,Chennai,Transport
+TXN_000051,USER_0034,2025-09-23,2517.06,INR,Reliance Smart,UPI,Debit,Savings,Chennai,Groceries
+TXN_000052,USER_0045,2025-09-22,499.48,INR,BigBasket,Credit Card,Debit,Wallet,Hyderabad,Groceries
+TXN_000053,USER_0006,2025-09-25,2075.98,INR,Reliance Smart,Credit Card,Debit,Savings,Chennai,Groceries
+TXN_000054,USER_0037,2025-09-22,1180.75,INR,Reliance Smart,Wallet,Debit,Credit Card,Chennai,Groceries
+TXN_000055,USER_0033,2025-09-22,2150.16,INR,Swiggy,Wallet,Debit,Wallet,Hyderabad,Dining
+TXN_000056,USER_0022,2025-10-12,1097.53,INR,Flipkart,Wallet,Debit,Credit Card,Hyderabad,E-commerce
+TXN_000057,USER_0021,2025-09-06,4218.22,INR,Metro Fuel,Credit Card,Debit,Credit Card,Bengaluru,Fuel
+TXN_000058,USER_0006,2025-09-15,953.55,INR,Swiggy,Credit Card,Debit,Wallet,Hyderabad,Dining
+TXN_000059,USER_0006,2025-10-13,4807.82,INR,Ola,Debit Card,Debit,Savings,Pune,Transport
+TXN_000060,USER_0048,2025-10-07,2137.95,INR,Flipkart,Wallet,Debit,Wallet,Hyderabad,E-commerce
+TXN_000061,USER_0004,2025-10-03,4246.6,INR,Flipkart,Wallet,Debit,Credit Card,Hyderabad,E-commerce
+TXN_000062,USER_0030,2025-09-08,3180.95,INR,Amazon,Wallet,Debit,Credit Card,Delhi,E-commerce
+TXN_000063,USER_0011,2025-10-14,3703.22,INR,BigBasket,UPI,Debit,Wallet,Hyderabad,Groceries
+TXN_000064,USER_0030,2025-10-14,3861.85,INR,BigBasket,Debit Card,Debit,Savings,Hyderabad,Groceries
+TXN_000065,USER_0031,2025-09-05,2573.74,INR,Flipkart,Wallet,Debit,Savings,Hyderabad,E-commerce
+TXN_000066,USER_0024,2025-10-09,2762.17,INR,Reliance Smart,Wallet,Debit,Credit Card,Chennai,Groceries
+TXN_000067,USER_0009,2025-09-04,2618.58,INR,Amazon,Wallet,Debit,Credit Card,Delhi,E-commerce
+TXN_000068,USER_0003,2025-09-06,2981.49,INR,Metro Fuel,UPI,Debit,Savings,Bengaluru,Fuel
+TXN_000069,USER_0031,2025-10-02,244.03,INR,Flipkart,UPI,Debit,Wallet,Hyderabad,E-commerce
+TXN_000070,USER_0040,2025-09-30,2038.02,INR,Myntra,Credit Card,Debit,Credit Card,Pune,Clothing
+TXN_000071,USER_0037,2025-10-05,3070.32,INR,Zomato,Debit Card,Debit,Savings,Pune,Dining
+TXN_000072,USER_0036,2025-10-10,3028.85,INR,Zomato,Credit Card,Debit,Credit Card,Pune,Dining
+TXN_000073,USER_0024,2025-09-16,3985.48,INR,Swiggy,Debit Card,Debit,Wallet,Hyderabad,Dining
+TXN_000074,USER_0031,2025-09-13,3309.55,INR,Ola,UPI,Debit,Savings,Pune,Transport
+TXN_000075,USER_0006,2025-10-12,4961.45,INR,Croma,Wallet,Debit,Credit Card,Chennai,Electronics
+TXN_000076,USER_0002,2025-09-30,1490.89,INR,Croma,Credit Card,Debit,Wallet,Chennai,Electronics
+TXN_000077,USER_0020,2025-09-19,1859.84,INR,Zomato,Wallet,Debit,Credit Card,Pune,Dining
+TXN_000078,USER_0028,2025-09-17,1980.85,INR,Apollo Pharmacy,Credit Card,Debit,Wallet,Chennai,Healthcare
+TXN_000079,USER_0011,2025-09-19,2382.48,INR,Swiggy,UPI,Debit,Wallet,Hyderabad,Dining
+TXN_000080,USER_0004,2025-09-28,4196.39,INR,Croma,UPI,Debit,Savings,Chennai,Electronics
+TXN_000081,USER_0015,2025-09-26,1255.38,INR,Zomato,UPI,Debit,Wallet,Pune,Dining
+TXN_000082,USER_0006,2025-10-07,3902.4,INR,Ola,Credit Card,Debit,Credit Card,Pune,Transport
+TXN_000083,USER_0049,2025-09-26,2086.02,INR,Croma,Debit Card,Debit,Wallet,Chennai,Electronics
+TXN_000084,USER_0030,2025-09-23,3049.09,INR,Reliance Smart,Credit Card,Debit,Wallet,Chennai,Groceries
+TXN_000085,USER_0038,2025-09-09,3199.45,INR,Reliance Smart,Debit Card,Debit,Savings,Chennai,Groceries
+TXN_000086,USER_0002,2025-09-12,1926.96,INR,BigBasket,Credit Card,Debit,Wallet,Hyderabad,Groceries
+TXN_000087,USER_0015,2025-09-01,2611.81,INR,BigBasket,Credit Card,Debit,Wallet,Hyderabad,Groceries
+TXN_000088,USER_0011,2025-09-01,2123.85,INR,Metro Fuel,UPI,Debit,Credit Card,Bengaluru,Fuel
+TXN_000089,USER_0008,2025-10-04,438.75,INR,Flipkart,Wallet,Debit,Savings,Hyderabad,E-commerce
+TXN_000090,USER_0026,2025-10-02,2242.11,INR,Myntra,Wallet,Debit,Savings,Pune,Clothing
+TXN_000091,USER_0045,2025-09-25,577.23,INR,BigBasket,Debit Card,Debit,Savings,Hyderabad,Groceries
+TXN_000092,USER_0044,2025-10-10,2084.6,INR,Croma,Wallet,Debit,Wallet,Chennai,Electronics
+TXN_000093,USER_0005,2025-09-01,3005.3,INR,Amazon,Credit Card,Debit,Savings,Delhi,E-commerce
+TXN_000094,USER_0006,2025-09-16,2939.13,INR,Zomato,Credit Card,Debit,Wallet,Pune,Dining
+TXN_000095,USER_0026,2025-10-09,3346.84,INR,Amazon,UPI,Debit,Wallet,Delhi,E-commerce
+TXN_000096,USER_0004,2025-09-05,566.78,INR,Ola,UPI,Debit,Credit Card,Pune,Transport
+TXN_000097,USER_0019,2025-09-22,3295.4,INR,BigBasket,Wallet,Debit,Credit Card,Hyderabad,Groceries
+TXN_000098,USER_0020,2025-09-29,1629.53,INR,Myntra,Debit Card,Debit,Credit Card,Pune,Clothing
+TXN_000099,USER_0033,2025-09-03,2055.33,INR,Ola,Wallet,Debit,Credit Card,Pune,Transport
+TXN_000100,USER_0020,2025-09-12,4304.13,INR,Apollo Pharmacy,Wallet,Debit,Credit Card,Chennai,Healthcare
+TXN_000101,USER_0049,2025-09-26,144.25,INR,Apollo Pharmacy,Wallet,Debit,Wallet,Chennai,Healthcare
+TXN_000102,USER_0012,2025-09-16,2983.22,INR,Amazon,Wallet,Debit,Wallet,Delhi,E-commerce
+TXN_000103,USER_0047,2025-10-07,3033.7,INR,Flipkart,Credit Card,Debit,Savings,Hyderabad,E-commerce
+TXN_000104,USER_0001,2025-09-22,2043.63,INR,Swiggy,Debit Card,Debit,Wallet,Hyderabad,Dining
+TXN_000105,USER_0026,2025-09-29,1261.44,INR,Flipkart,Credit Card,Debit,Wallet,Hyderabad,E-commerce
+TXN_000106,USER_0014,2025-09-14,1249.9,INR,Croma,Debit Card,Debit,Credit Card,Chennai,Electronics
+TXN_000107,USER_0038,2025-09-28,4430.18,INR,Reliance Smart,UPI,Debit,Wallet,Chennai,Groceries
+TXN_000108,USER_0037,2025-09-05,2265.92,INR,Metro Fuel,Wallet,Debit,Credit Card,Bengaluru,Fuel
+TXN_000109,USER_0011,2025-09-30,1721.36,INR,Flipkart,Credit Card,Debit,Savings,Hyderabad,E-commerce
+TXN_000110,USER_0036,2025-09-05,2299.01,INR,Metro Fuel,Debit Card,Debit,Savings,Bengaluru,Fuel
+TXN_000111,USER_0013,2025-09-12,3380.01,INR,Metro Fuel,UPI,Debit,Wallet,Bengaluru,Fuel
+TXN_000112,USER_0043,2025-09-16,814.21,INR,Myntra,UPI,Debit,Savings,Pune,Clothing
+TXN_000113,USER_0003,2025-09-26,2302.23,INR,BigBasket,Wallet,Debit,Wallet,Hyderabad,Groceries
+TXN_000114,USER_0033,2025-09-26,2980.63,INR,Myntra,Debit Card,Debit,Savings,Pune,Clothing
+TXN_000115,USER_0006,2025-09-21,4748.06,INR,Metro Fuel,Credit Card,Debit,Credit Card,Bengaluru,Fuel
+TXN_000116,USER_0050,2025-10-09,1337.39,INR,Ola,Wallet,Debit,Credit Card,Pune,Transport
+TXN_000117,USER_0010,2025-10-06,1860.33,INR,Apollo Pharmacy,Credit Card,Debit,Credit Card,Chennai,Healthcare
+TXN_000118,USER_0005,2025-10-03,1958.86,INR,Metro Fuel,UPI,Debit,Credit Card,Bengaluru,Fuel
+TXN_000119,USER_0023,2025-09-30,3067.14,INR,Myntra,Credit Card,Debit,Wallet,Pune,Clothing
+TXN_000120,USER_0010,2025-10-07,1847.99,INR,Ola,Credit Card,Debit,Savings,Pune,Transport
+TXN_000121,USER_0044,2025-09-23,2714.21,INR,Myntra,Wallet,Debit,Wallet,Pune,Clothing
+TXN_000122,USER_0002,2025-09-10,3930.77,INR,Flipkart,Credit Card,Debit,Credit Card,Hyderabad,E-commerce
+TXN_000123,USER_0013,2025-09-05,3556.39,INR,Zomato,Wallet,Debit,Wallet,Pune,Dining
+TXN_000124,USER_0040,2025-10-06,2287.21,INR,Amazon,UPI,Debit,Savings,Delhi,E-commerce
+TXN_000125,USER_0002,2025-10-04,4334.66,INR,Swiggy,Wallet,Debit,Wallet,Hyderabad,Dining
+TXN_000126,USER_0020,2025-10-01,2834.89,INR,Reliance Smart,Wallet,Debit,Savings,Chennai,Groceries
+TXN_000127,USER_0001,2025-09-10,2745.54,INR,Myntra,Debit Card,Debit,Wallet,Pune,Clothing
+TXN_000128,USER_0037,2025-09-19,267.52,INR,Swiggy,Credit Card,Debit,Savings,Hyderabad,Dining
+TXN_000129,USER_0009,2025-10-02,4934.8,INR,Uber,UPI,Debit,Savings,Chennai,Transport
+TXN_000130,USER_0017,2025-09-01,702.56,INR,Myntra,Wallet,Debit,Credit Card,Pune,Clothing
+TXN_000131,USER_0009,2025-09-05,1232.54,INR,Zomato,UPI,Debit,Savings,Pune,Dining
+TXN_000132,USER_0011,2025-09-04,353.31,INR,Swiggy,Debit Card,Debit,Credit Card,Hyderabad,Dining
+TXN_000133,USER_0015,2025-09-16,3236.01,INR,Reliance Smart,Credit Card,Debit,Credit Card,Chennai,Groceries
+TXN_000134,USER_0024,2025-09-24,1201.04,INR,Metro Fuel,Wallet,Debit,Credit Card,Bengaluru,Fuel
+TXN_000135,USER_0038,2025-09-16,982.05,INR,Myntra,Credit Card,Debit,Wallet,Pune,Clothing
+TXN_000136,USER_0035,2025-09-02,533.92,INR,BigBasket,Debit Card,Debit,Wallet,Hyderabad,Groceries
+TXN_000137,USER_0030,2025-09-28,606.21,INR,Amazon,Debit Card,Debit,Wallet,Delhi,E-commerce
+TXN_000138,USER_0031,2025-10-02,2964.89,INR,Zomato,UPI,Debit,Wallet,Pune,Dining
+TXN_000139,USER_0049,2025-09-27,3472.22,INR,Croma,Wallet,Debit,Savings,Chennai,Electronics
+TXN_000140,USER_0005,2025-09-20,2047.16,INR,Croma,UPI,Debit,Savings,Chennai,Electronics
+TXN_000141,USER_0044,2025-09-24,2451.5,INR,Swiggy,Debit Card,Debit,Wallet,Hyderabad,Dining
+TXN_000142,USER_0050,2025-09-12,3461.24,INR,Zomato,Credit Card,Debit,Savings,Pune,Dining
+TXN_000143,USER_0014,2025-10-05,185.16,INR,Ola,UPI,Debit,Savings,Pune,Transport
+TXN_000144,USER_0011,2025-10-03,1683.34,INR,Reliance Smart,UPI,Debit,Credit Card,Chennai,Groceries
+TXN_000145,USER_0009,2025-10-03,4868.18,INR,Amazon,Credit Card,Debit,Credit Card,Delhi,E-commerce
+TXN_000146,USER_0034,2025-10-13,2942.55,INR,Metro Fuel,UPI,Debit,Credit Card,Bengaluru,Fuel
+TXN_000147,USER_0012,2025-10-07,1345.7,INR,Myntra,Credit Card,Debit,Credit Card,Pune,Clothing
+TXN_000148,USER_0035,2025-09-12,2656.48,INR,Myntra,Wallet,Debit,Savings,Pune,Clothing
+TXN_000149,USER_0035,2025-09-03,1779.0,INR,Croma,Credit Card,Debit,Wallet,Chennai,Electronics
+TXN_000150,USER_0001,2025-09-01,2708.0,INR,Myntra,Wallet,Debit,Savings,Pune,Clothing
+TXN_000151,USER_0040,2025-10-03,716.13,INR,Amazon,Credit Card,Debit,Savings,Delhi,E-commerce
+TXN_000152,USER_0022,2025-10-10,750.3,INR,BigBasket,Debit Card,Debit,Savings,Hyderabad,Groceries
+TXN_000153,USER_0029,2025-09-10,803.36,INR,Uber,Debit Card,Debit,Credit Card,Chennai,Transport
+TXN_000154,USER_0008,2025-10-13,4705.12,INR,Apollo Pharmacy,Wallet,Debit,Credit Card,Chennai,Healthcare
+TXN_000155,USER_0011,2025-10-14,3691.2,INR,Flipkart,Wallet,Debit,Credit Card,Hyderabad,E-commerce
+TXN_000156,USER_0041,2025-09-29,895.67,INR,Swiggy,Debit Card,Debit,Wallet,Hyderabad,Dining
+TXN_000157,USER_0037,2025-09-13,1022.91,INR,BigBasket,Wallet,Debit,Savings,Hyderabad,Groceries
+TXN_000158,USER_0014,2025-09-12,3681.06,INR,Metro Fuel,Credit Card,Debit,Wallet,Bengaluru,Fuel
+TXN_000159,USER_0030,2025-10-01,865.2,INR,Croma,Credit Card,Debit,Credit Card,Chennai,Electronics
+TXN_000160,USER_0035,2025-09-02,1249.35,INR,Swiggy,Debit Card,Debit,Wallet,Hyderabad,Dining
+TXN_000161,USER_0021,2025-10-05,4820.4,INR,Myntra,UPI,Debit,Savings,Pune,Clothing
+TXN_000162,USER_0037,2025-09-23,1351.0,INR,Zomato,Credit Card,Debit,Savings,Pune,Dining
+TXN_000163,USER_0005,2025-09-17,3342.0,INR,Metro Fuel,Wallet,Debit,Credit Card,Bengaluru,Fuel
+TXN_000164,USER_0019,2025-09-26,4895.29,INR,Swiggy,UPI,Debit,Credit Card,Hyderabad,Dining
+TXN_000165,USER_0014,2025-09-08,1934.05,INR,Reliance Smart,UPI,Debit,Wallet,Chennai,Groceries
+TXN_000166,USER_0026,2025-09-29,185.83,INR,Myntra,Credit Card,Debit,Credit Card,Pune,Clothing
+TXN_000167,USER_0004,2025-09-26,1296.32,INR,Swiggy,Credit Card,Debit,Credit Card,Hyderabad,Dining
+TXN_000168,USER_0025,2025-09-10,4171.3,INR,Zomato,UPI,Debit,Savings,Pune,Dining
+TXN_000169,USER_0045,2025-09-26,4336.58,INR,Reliance Smart,UPI,Debit,Credit Card,Chennai,Groceries
+TXN_000170,USER_0042,2025-10-04,3865.74,INR,Myntra,Debit Card,Debit,Credit Card,Pune,Clothing
+TXN_000171,USER_0025,2025-10-11,654.24,INR,Uber,Wallet,Debit,Savings,Chennai,Transport
+TXN_000172,USER_0018,2025-09-07,3998.0,INR,BigBasket,Debit Card,Debit,Savings,Hyderabad,Groceries
+TXN_000173,USER_0040,2025-09-04,4601.52,INR,Ola,Credit Card,Debit,Wallet,Pune,Transport
+TXN_000174,USER_0008,2025-09-11,3042.99,INR,Croma,Debit Card,Debit,Credit Card,Chennai,Electronics
+TXN_000175,USER_0039,2025-09-29,4710.29,INR,Flipkart,Debit Card,Debit,Savings,Hyderabad,E-commerce
+TXN_000176,USER_0040,2025-10-06,4151.51,INR,Amazon,Debit Card,Debit,Wallet,Delhi,E-commerce
+TXN_000177,USER_0014,2025-09-25,3368.16,INR,Croma,Debit Card,Debit,Wallet,Chennai,Electronics
+TXN_000178,USER_0032,2025-09-21,2928.21,INR,Flipkart,Wallet,Debit,Credit Card,Hyderabad,E-commerce
+TXN_000179,USER_0038,2025-10-06,1808.01,INR,Metro Fuel,Wallet,Debit,Credit Card,Bengaluru,Fuel
+TXN_000180,USER_0033,2025-09-10,880.51,INR,Flipkart,UPI,Debit,Wallet,Hyderabad,E-commerce
+TXN_000181,USER_0023,2025-10-07,3064.27,INR,Myntra,Credit Card,Debit,Savings,Pune,Clothing
+TXN_000182,USER_0015,2025-09-09,1658.75,INR,Uber,Debit Card,Debit,Wallet,Chennai,Transport
+TXN_000183,USER_0033,2025-09-24,4345.55,INR,Ola,UPI,Debit,Credit Card,Pune,Transport
+TXN_000184,USER_0025,2025-10-05,4967.35,INR,BigBasket,UPI,Debit,Savings,Hyderabad,Groceries
+TXN_000185,USER_0017,2025-10-05,3786.9,INR,BigBasket,UPI,Debit,Savings,Hyderabad,Groceries
+TXN_000186,USER_0033,2025-10-06,543.36,INR,Zomato,Wallet,Debit,Wallet,Pune,Dining
+TXN_000187,USER_0047,2025-09-18,1514.56,INR,Amazon,Debit Card,Debit,Credit Card,Delhi,E-commerce
+TXN_000188,USER_0002,2025-10-09,634.64,INR,Swiggy,Debit Card,Debit,Wallet,Hyderabad,Dining
+TXN_000189,USER_0014,2025-10-02,3287.51,INR,Uber,Credit Card,Debit,Wallet,Chennai,Transport
+TXN_000190,USER_0040,2025-09-24,3849.44,INR,Swiggy,Debit Card,Debit,Wallet,Hyderabad,Dining
+TXN_000191,USER_0040,2025-09-23,4635.81,INR,Ola,Debit Card,Debit,Savings,Pune,Transport
+TXN_000192,USER_0039,2025-10-02,2247.04,INR,Flipkart,UPI,Debit,Savings,Hyderabad,E-commerce
+TXN_000193,USER_0006,2025-10-07,4516.74,INR,BigBasket,Credit Card,Debit,Credit Card,Hyderabad,Groceries
+TXN_000194,USER_0006,2025-09-12,4401.67,INR,Ola,Debit Card,Debit,Credit Card,Pune,Transport
+TXN_000195,USER_0003,2025-09-13,1654.26,INR,Flipkart,Wallet,Debit,Wallet,Hyderabad,E-commerce
+TXN_000196,USER_0007,2025-09-23,4357.61,INR,BigBasket,Debit Card,Debit,Wallet,Hyderabad,Groceries
+TXN_000197,USER_0008,2025-09-25,1940.79,INR,Flipkart,UPI,Debit,Wallet,Hyderabad,E-commerce
+TXN_000198,USER_0042,2025-10-05,1554.66,INR,Amazon,Wallet,Debit,Credit Card,Delhi,E-commerce
+TXN_000199,USER_0015,2025-10-11,3280.47,INR,Uber,UPI,Debit,Savings,Chennai,Transport
+TXN_000200,USER_0047,2025-09-30,1709.07,INR,Croma,Debit Card,Debit,Savings,Chennai,Electronics
+TXN_000201,USER_0029,2025-09-17,3188.02,INR,Reliance Smart,Wallet,Debit,Wallet,Chennai,Groceries
+TXN_000202,USER_0033,2025-09-20,3088.18,INR,Metro Fuel,Credit Card,Debit,Wallet,Bengaluru,Fuel
+TXN_000203,USER_0030,2025-09-25,2860.85,INR,Ola,Credit Card,Debit,Wallet,Pune,Transport
+TXN_000204,USER_0039,2025-09-22,1964.06,INR,Ola,Wallet,Debit,Wallet,Pune,Transport
+TXN_000205,USER_0027,2025-09-13,2787.65,INR,Reliance Smart,Wallet,Debit,Credit Card,Chennai,Groceries
+TXN_000206,USER_0036,2025-09-19,3022.78,INR,Croma,UPI,Debit,Savings,Chennai,Electronics
+TXN_000207,USER_0029,2025-10-06,2773.87,INR,Apollo Pharmacy,Wallet,Debit,Wallet,Chennai,Healthcare
+TXN_000208,USER_0038,2025-09-12,2277.66,INR,Myntra,UPI,Debit,Credit Card,Pune,Clothing
+TXN_000209,USER_0033,2025-10-11,171.87,INR,Amazon,Debit Card,Debit,Wallet,Delhi,E-commerce
+TXN_000210,USER_0037,2025-09-19,2976.6,INR,Amazon,UPI,Debit,Wallet,Delhi,E-commerce
+TXN_000211,USER_0027,2025-09-12,925.38,INR,Reliance Smart,Wallet,Debit,Savings,Chennai,Groceries
+TXN_000212,USER_0033,2025-09-09,3248.62,INR,Swiggy,Wallet,Debit,Wallet,Hyderabad,Dining
+TXN_000213,USER_0004,2025-09-07,3820.79,INR,Flipkart,Debit Card,Debit,Savings,Hyderabad,E-commerce
+TXN_000214,USER_0022,2025-09-28,2552.18,INR,Myntra,Wallet,Debit,Savings,Pune,Clothing
+TXN_000215,USER_0002,2025-09-14,2757.58,INR,Uber,Wallet,Debit,Savings,Chennai,Transport
+TXN_000216,USER_0010,2025-10-01,4762.24,INR,Uber,Credit Card,Debit,Credit Card,Chennai,Transport
+TXN_000217,USER_0005,2025-09-19,4251.12,INR,Reliance Smart,Credit Card,Debit,Credit Card,Chennai,Groceries
+TXN_000218,USER_0010,2025-09-16,4579.76,INR,Amazon,Debit Card,Debit,Savings,Delhi,E-commerce
+TXN_000219,USER_0033,2025-09-05,4087.45,INR,Uber,UPI,Debit,Wallet,Chennai,Transport
+TXN_000220,USER_0038,2025-10-05,633.7,INR,Apollo Pharmacy,Credit Card,Debit,Savings,Chennai,Healthcare
+TXN_000221,USER_0013,2025-09-12,830.06,INR,Ola,UPI,Debit,Wallet,Pune,Transport
+TXN_000222,USER_0031,2025-09-25,2680.46,INR,Zomato,Wallet,Debit,Savings,Pune,Dining
+TXN_000223,USER_0047,2025-09-21,1305.74,INR,Metro Fuel,Credit Card,Debit,Wallet,Bengaluru,Fuel
+TXN_000224,USER_0036,2025-10-06,2435.81,INR,Reliance Smart,Debit Card,Debit,Credit Card,Chennai,Groceries
+TXN_000225,USER_0045,2025-09-23,2032.39,INR,Swiggy,Debit Card,Debit,Wallet,Hyderabad,Dining
+TXN_000226,USER_0024,2025-09-16,2792.13,INR,Flipkart,Debit Card,Debit,Savings,Hyderabad,E-commerce
+TXN_000227,USER_0015,2025-10-09,3759.69,INR,Metro Fuel,Credit Card,Debit,Credit Card,Bengaluru,Fuel
+TXN_000228,USER_0029,2025-10-12,3605.91,INR,Flipkart,UPI,Debit,Wallet,Hyderabad,E-commerce
+TXN_000229,USER_0008,2025-10-09,2654.05,INR,BigBasket,Wallet,Debit,Wallet,Hyderabad,Groceries
+TXN_000230,USER_0005,2025-09-14,4129.73,INR,Metro Fuel,UPI,Debit,Wallet,Bengaluru,Fuel
+TXN_000231,USER_0029,2025-10-01,2211.22,INR,Zomato,UPI,Debit,Wallet,Pune,Dining
+TXN_000232,USER_0047,2025-09-05,4493.9,INR,Amazon,Wallet,Debit,Wallet,Delhi,E-commerce
+TXN_000233,USER_0004,2025-10-05,449.27,INR,Apollo Pharmacy,Wallet,Debit,Credit Card,Chennai,Healthcare
+TXN_000234,USER_0012,2025-09-23,4777.83,INR,Ola,Credit Card,Debit,Credit Card,Pune,Transport
+TXN_000235,USER_0045,2025-09-29,3308.0,INR,Ola,Credit Card,Debit,Credit Card,Pune,Transport
+TXN_000236,USER_0002,2025-10-13,1962.37,INR,Apollo Pharmacy,Credit Card,Debit,Credit Card,Chennai,Healthcare
+TXN_000237,USER_0027,2025-09-11,1066.06,INR,Myntra,Credit Card,Debit,Savings,Pune,Clothing
+TXN_000238,USER_0031,2025-09-18,2448.0,INR,BigBasket,Credit Card,Debit,Credit Card,Hyderabad,Groceries
+TXN_000239,USER_0036,2025-09-12,1053.34,INR,Flipkart,Wallet,Debit,Wallet,Hyderabad,E-commerce
+TXN_000240,USER_0036,2025-09-09,915.02,INR,Zomato,UPI,Debit,Wallet,Pune,Dining
+TXN_000241,USER_0026,2025-09-10,3125.02,INR,Uber,Credit Card,Debit,Credit Card,Chennai,Transport
+TXN_000242,USER_0043,2025-10-14,2663.12,INR,Metro Fuel,Credit Card,Debit,Wallet,Bengaluru,Fuel
+TXN_000243,USER_0027,2025-09-17,3383.47,INR,BigBasket,UPI,Debit,Credit Card,Hyderabad,Groceries
+TXN_000244,USER_0005,2025-10-08,4655.07,INR,Reliance Smart,Credit Card,Debit,Wallet,Chennai,Groceries
+TXN_000245,USER_0020,2025-09-07,2708.08,INR,Metro Fuel,UPI,Debit,Savings,Bengaluru,Fuel
+TXN_000246,USER_0011,2025-09-13,2946.57,INR,Zomato,UPI,Debit,Savings,Pune,Dining
+TXN_000247,USER_0010,2025-10-10,539.17,INR,Swiggy,Wallet,Debit,Credit Card,Hyderabad,Dining
+TXN_000248,USER_0040,2025-10-12,3616.42,INR,Swiggy,Debit Card,Debit,Credit Card,Hyderabad,Dining
+TXN_000249,USER_0038,2025-09-09,2059.54,INR,BigBasket,Wallet,Debit,Credit Card,Hyderabad,Groceries
+TXN_000250,USER_0006,2025-09-27,4885.95,INR,Amazon,Debit Card,Debit,Wallet,Delhi,E-commerce
+TXN_000251,USER_0008,2025-09-02,4133.55,INR,Zomato,Debit Card,Debit,Credit Card,Pune,Dining
+TXN_000252,USER_0023,2025-09-05,2660.16,INR,Zomato,Debit Card,Debit,Savings,Pune,Dining
+TXN_000253,USER_0047,2025-09-29,703.79,INR,Apollo Pharmacy,Credit Card,Debit,Wallet,Chennai,Healthcare
+TXN_000254,USER_0026,2025-10-07,4311.14,INR,Amazon,Wallet,Debit,Credit Card,Delhi,E-commerce
+TXN_000255,USER_0046,2025-10-08,4018.93,INR,Flipkart,Debit Card,Debit,Wallet,Hyderabad,E-commerce
+TXN_000256,USER_0043,2025-09-19,1004.47,INR,Flipkart,UPI,Debit,Wallet,Hyderabad,E-commerce
+TXN_000257,USER_0012,2025-09-08,1546.86,INR,Uber,Credit Card,Debit,Credit Card,Chennai,Transport
+TXN_000258,USER_0026,2025-09-01,3987.7,INR,Ola,Wallet,Debit,Wallet,Pune,Transport
+TXN_000259,USER_0013,2025-09-22,1007.62,INR,Swiggy,Debit Card,Debit,Savings,Hyderabad,Dining
+TXN_000260,USER_0040,2025-09-17,4596.99,INR,Reliance Smart,UPI,Debit,Savings,Chennai,Groceries
+TXN_000261,USER_0018,2025-09-07,2180.18,INR,Flipkart,Wallet,Debit,Wallet,Hyderabad,E-commerce
+TXN_000262,USER_0025,2025-09-25,526.49,INR,Amazon,Wallet,Debit,Credit Card,Delhi,E-commerce
+TXN_000263,USER_0033,2025-09-04,4097.17,INR,Zomato,Credit Card,Debit,Wallet,Pune,Dining
+TXN_000264,USER_0047,2025-10-06,1930.2,INR,Reliance Smart,Wallet,Debit,Savings,Chennai,Groceries
+TXN_000265,USER_0040,2025-09-06,2679.85,INR,Croma,Credit Card,Debit,Wallet,Chennai,Electronics
+TXN_000266,USER_0043,2025-10-01,650.29,INR,Flipkart,Debit Card,Debit,Wallet,Hyderabad,E-commerce
+TXN_000267,USER_0012,2025-09-19,112.66,INR,Zomato,Credit Card,Debit,Savings,Pune,Dining
+TXN_000268,USER_0044,2025-10-14,3226.13,INR,Flipkart,UPI,Debit,Wallet,Hyderabad,E-commerce
+TXN_000269,USER_0036,2025-10-09,2624.36,INR,Swiggy,Credit Card,Debit,Wallet,Hyderabad,Dining
+TXN_000270,USER_0048,2025-09-27,3008.34,INR,Croma,UPI,Debit,Credit Card,Chennai,Electronics
+TXN_000271,USER_0004,2025-09-10,3989.34,INR,Metro Fuel,Credit Card,Debit,Credit Card,Bengaluru,Fuel
+TXN_000272,USER_0005,2025-09-26,3268.37,INR,Flipkart,Wallet,Debit,Savings,Hyderabad,E-commerce
+TXN_000273,USER_0037,2025-09-19,956.39,INR,Amazon,Debit Card,Debit,Savings,Delhi,E-commerce
+TXN_000274,USER_0008,2025-10-09,1867.79,INR,Flipkart,UPI,Debit,Savings,Hyderabad,E-commerce
+TXN_000275,USER_0042,2025-09-03,4538.87,INR,Ola,Credit Card,Debit,Credit Card,Pune,Transport
+TXN_000276,USER_0049,2025-09-13,3872.73,INR,Reliance Smart,Credit Card,Debit,Savings,Chennai,Groceries
+TXN_000277,USER_0028,2025-09-28,2827.52,INR,Reliance Smart,Credit Card,Debit,Savings,Chennai,Groceries
+TXN_000278,USER_0031,2025-09-20,1352.66,INR,Swiggy,Wallet,Debit,Savings,Hyderabad,Dining
+TXN_000279,USER_0009,2025-09-28,1580.1,INR,Amazon,Wallet,Debit,Credit Card,Delhi,E-commerce
+TXN_000280,USER_0029,2025-09-08,3686.59,INR,Croma,UPI,Debit,Wallet,Chennai,Electronics
+TXN_000281,USER_0014,2025-10-11,4270.75,INR,Apollo Pharmacy,UPI,Debit,Savings,Chennai,Healthcare
+TXN_000282,USER_0040,2025-10-09,3389.98,INR,Amazon,Wallet,Debit,Wallet,Delhi,E-commerce
+TXN_000283,USER_0041,2025-09-01,4066.7,INR,Reliance Smart,UPI,Debit,Savings,Chennai,Groceries
+TXN_000284,USER_0022,2025-09-03,3856.62,INR,Ola,Debit Card,Debit,Wallet,Pune,Transport
+TXN_000285,USER_0011,2025-09-13,833.55,INR,Metro Fuel,Debit Card,Debit,Credit Card,Bengaluru,Fuel
+TXN_000286,USER_0023,2025-09-28,2177.33,INR,Swiggy,Wallet,Debit,Credit Card,Hyderabad,Dining
+TXN_000287,USER_0001,2025-09-25,849.62,INR,Apollo Pharmacy,UPI,Debit,Savings,Chennai,Healthcare
+TXN_000288,USER_0046,2025-10-03,1252.65,INR,Ola,Credit Card,Debit,Wallet,Pune,Transport
+TXN_000289,USER_0037,2025-10-08,4359.37,INR,Croma,Debit Card,Debit,Credit Card,Chennai,Electronics
+TXN_000290,USER_0021,2025-09-06,2417.17,INR,Croma,Wallet,Debit,Savings,Chennai,Electronics
+TXN_000291,USER_0026,2025-10-14,2723.25,INR,Ola,UPI,Debit,Savings,Pune,Transport
+TXN_000292,USER_0046,2025-10-02,974.39,INR,BigBasket,Wallet,Debit,Credit Card,Hyderabad,Groceries
+TXN_000293,USER_0036,2025-09-21,1630.13,INR,Swiggy,Credit Card,Debit,Credit Card,Hyderabad,Dining
+TXN_000294,USER_0023,2025-09-16,1228.21,INR,Amazon,Debit Card,Debit,Savings,Delhi,E-commerce
+TXN_000295,USER_0001,2025-09-21,1110.31,INR,Zomato,Wallet,Debit,Wallet,Pune,Dining
+TXN_000296,USER_0040,2025-09-11,3226.01,INR,Metro Fuel,Wallet,Debit,Wallet,Bengaluru,Fuel
+TXN_000297,USER_0015,2025-10-07,1358.73,INR,Zomato,Wallet,Debit,Wallet,Pune,Dining
+TXN_000298,USER_0021,2025-10-06,3196.88,INR,Amazon,Credit Card,Debit,Savings,Delhi,E-commerce
+TXN_000299,USER_0047,2025-10-05,386.43,INR,Amazon,Wallet,Debit,Credit Card,Delhi,E-commerce
+TXN_000300,USER_0009,2025-09-19,794.69,INR,Swiggy,Credit Card,Debit,Savings,Hyderabad,Dining
+TXN_000301,USER_0009,2025-09-20,1445.25,INR,Amazon,Credit Card,Debit,Credit Card,Delhi,E-commerce
+TXN_000302,USER_0010,2025-09-18,3025.53,INR,Reliance Smart,Credit Card,Debit,Wallet,Chennai,Groceries
+TXN_000303,USER_0026,2025-10-11,3411.62,INR,BigBasket,Debit Card,Debit,Wallet,Hyderabad,Groceries
+TXN_000304,USER_0041,2025-09-14,2269.31,INR,Apollo Pharmacy,Debit Card,Debit,Credit Card,Chennai,Healthcare
+TXN_000305,USER_0035,2025-09-15,2284.38,INR,Amazon,Wallet,Debit,Credit Card,Delhi,E-commerce
+TXN_000306,USER_0025,2025-10-01,3650.13,INR,Zomato,Wallet,Debit,Savings,Pune,Dining
+TXN_000307,USER_0026,2025-09-01,177.52,INR,Amazon,Debit Card,Debit,Wallet,Delhi,E-commerce
+TXN_000308,USER_0011,2025-09-03,1771.34,INR,Croma,UPI,Debit,Savings,Chennai,Electronics
+TXN_000309,USER_0038,2025-09-16,4111.66,INR,BigBasket,Debit Card,Debit,Savings,Hyderabad,Groceries
+TXN_000310,USER_0002,2025-09-23,3055.78,INR,Reliance Smart,Credit Card,Debit,Savings,Chennai,Groceries
+TXN_000311,USER_0007,2025-09-11,1752.41,INR,Reliance Smart,Debit Card,Debit,Wallet,Chennai,Groceries
+TXN_000312,USER_0018,2025-09-12,4537.07,INR,Flipkart,Credit Card,Debit,Savings,Hyderabad,E-commerce
+TXN_000313,USER_0027,2025-09-10,3885.85,INR,Reliance Smart,Wallet,Debit,Savings,Chennai,Groceries
+TXN_000314,USER_0034,2025-10-02,1397.99,INR,Flipkart,UPI,Debit,Savings,Hyderabad,E-commerce
+TXN_000315,USER_0027,2025-09-16,3261.92,INR,Ola,Wallet,Debit,Savings,Pune,Transport
+TXN_000316,USER_0017,2025-09-08,3019.18,INR,Metro Fuel,Credit Card,Debit,Savings,Bengaluru,Fuel
+TXN_000317,USER_0043,2025-10-08,2065.82,INR,Uber,Credit Card,Debit,Savings,Chennai,Transport
+TXN_000318,USER_0044,2025-09-12,1898.08,INR,Reliance Smart,Credit Card,Debit,Wallet,Chennai,Groceries
+TXN_000319,USER_0024,2025-09-24,1783.45,INR,Apollo Pharmacy,UPI,Debit,Savings,Chennai,Healthcare
+TXN_000320,USER_0025,2025-09-28,3124.06,INR,Croma,Debit Card,Debit,Credit Card,Chennai,Electronics
+TXN_000321,USER_0007,2025-09-08,2267.81,INR,Myntra,Wallet,Debit,Savings,Pune,Clothing
+TXN_000322,USER_0006,2025-09-28,4176.13,INR,Ola,Wallet,Debit,Savings,Pune,Transport
+TXN_000323,USER_0024,2025-10-06,3381.05,INR,Reliance Smart,Debit Card,Debit,Wallet,Chennai,Groceries
+TXN_000324,USER_0033,2025-09-26,442.66,INR,Metro Fuel,Wallet,Debit,Wallet,Bengaluru,Fuel
+TXN_000325,USER_0049,2025-09-08,3236.82,INR,Flipkart,UPI,Debit,Credit Card,Hyderabad,E-commerce
+TXN_000326,USER_0029,2025-09-28,1428.62,INR,Zomato,Wallet,Debit,Credit Card,Pune,Dining
+TXN_000327,USER_0043,2025-09-28,3004.78,INR,Myntra,Credit Card,Debit,Wallet,Pune,Clothing
+TXN_000328,USER_0022,2025-10-07,3432.65,INR,Metro Fuel,Debit Card,Debit,Wallet,Bengaluru,Fuel
+TXN_000329,USER_0026,2025-10-11,1231.06,INR,Metro Fuel,UPI,Debit,Savings,Bengaluru,Fuel
+TXN_000330,USER_0028,2025-10-06,2338.61,INR,Reliance Smart,Debit Card,Debit,Wallet,Chennai,Groceries
+TXN_000331,USER_0050,2025-09-27,1032.59,INR,Ola,UPI,Debit,Credit Card,Pune,Transport
+TXN_000332,USER_0021,2025-09-17,356.46,INR,Myntra,Credit Card,Debit,Savings,Pune,Clothing
+TXN_000333,USER_0049,2025-09-09,1954.53,INR,Swiggy,Debit Card,Debit,Credit Card,Hyderabad,Dining
+TXN_000334,USER_0007,2025-10-03,1878.43,INR,Uber,Wallet,Debit,Savings,Chennai,Transport
+TXN_000335,USER_0017,2025-09-20,4977.85,INR,Swiggy,UPI,Debit,Wallet,Hyderabad,Dining
+TXN_000336,USER_0020,2025-09-13,2287.13,INR,Croma,Debit Card,Debit,Credit Card,Chennai,Electronics
+TXN_000337,USER_0041,2025-09-28,1734.49,INR,Myntra,Wallet,Debit,Savings,Pune,Clothing
+TXN_000338,USER_0049,2025-09-29,2944.33,INR,Swiggy,Debit Card,Debit,Savings,Hyderabad,Dining
+TXN_000339,USER_0020,2025-09-13,534.96,INR,Reliance Smart,Debit Card,Debit,Wallet,Chennai,Groceries
+TXN_000340,USER_0022,2025-10-05,4812.16,INR,BigBasket,Debit Card,Debit,Wallet,Hyderabad,Groceries
+TXN_000341,USER_0028,2025-09-06,3211.3,INR,Flipkart,UPI,Debit,Wallet,Hyderabad,E-commerce
+TXN_000342,USER_0040,2025-09-18,3798.71,INR,BigBasket,Wallet,Debit,Credit Card,Hyderabad,Groceries
+TXN_000343,USER_0049,2025-09-05,935.34,INR,Amazon,Credit Card,Debit,Savings,Delhi,E-commerce
+TXN_000344,USER_0007,2025-09-25,2106.44,INR,Swiggy,UPI,Debit,Wallet,Hyderabad,Dining
+TXN_000345,USER_0001,2025-09-02,2171.18,INR,Croma,UPI,Debit,Credit Card,Chennai,Electronics
+TXN_000346,USER_0032,2025-09-10,4126.85,INR,Amazon,UPI,Debit,Credit Card,Delhi,E-commerce
+TXN_000347,USER_0013,2025-09-30,106.06,INR,Zomato,Credit Card,Debit,Credit Card,Pune,Dining
+TXN_000348,USER_0030,2025-09-05,1574.18,INR,Apollo Pharmacy,Wallet,Debit,Wallet,Chennai,Healthcare
+TXN_000349,USER_0023,2025-10-03,4908.06,INR,Zomato,Wallet,Debit,Wallet,Pune,Dining
+TXN_000350,USER_0019,2025-09-01,2426.94,INR,Myntra,Wallet,Debit,Savings,Pune,Clothing
+TXN_000351,USER_0032,2025-09-18,1974.38,INR,Metro Fuel,Debit Card,Debit,Savings,Bengaluru,Fuel
+TXN_000352,USER_0030,2025-10-02,687.16,INR,Flipkart,Debit Card,Debit,Wallet,Hyderabad,E-commerce
+TXN_000353,USER_0029,2025-09-11,4873.41,INR,Swiggy,Debit Card,Debit,Credit Card,Hyderabad,Dining
+TXN_000354,USER_0049,2025-09-21,198.13,INR,Croma,Credit Card,Debit,Credit Card,Chennai,Electronics
+TXN_000355,USER_0045,2025-09-26,3712.18,INR,Croma,Debit Card,Debit,Credit Card,Chennai,Electronics
+TXN_000356,USER_0029,2025-09-25,3866.14,INR,Ola,Credit Card,Debit,Savings,Pune,Transport
+TXN_000357,USER_0030,2025-09-22,1293.92,INR,Apollo Pharmacy,Wallet,Debit,Credit Card,Chennai,Healthcare
+TXN_000358,USER_0016,2025-09-27,3390.64,INR,Uber,Debit Card,Debit,Savings,Chennai,Transport
+TXN_000359,USER_0040,2025-09-13,555.35,INR,Uber,Debit Card,Debit,Savings,Chennai,Transport
+TXN_000360,USER_0019,2025-10-03,1359.53,INR,Uber,UPI,Debit,Credit Card,Chennai,Transport
+TXN_000361,USER_0018,2025-10-04,3960.72,INR,Swiggy,Credit Card,Debit,Credit Card,Hyderabad,Dining
+TXN_000362,USER_0001,2025-10-11,4336.96,INR,Uber,Wallet,Debit,Wallet,Chennai,Transport
+TXN_000363,USER_0014,2025-10-05,3081.58,INR,Reliance Smart,UPI,Debit,Wallet,Chennai,Groceries
+TXN_000364,USER_0047,2025-09-01,2583.51,INR,BigBasket,UPI,Debit,Credit Card,Hyderabad,Groceries
+TXN_000365,USER_0050,2025-09-21,880.59,INR,Croma,Wallet,Debit,Savings,Chennai,Electronics
+TXN_000366,USER_0002,2025-09-06,409.23,INR,Apollo Pharmacy,UPI,Debit,Savings,Chennai,Healthcare
+TXN_000367,USER_0028,2025-09-28,676.48,INR,BigBasket,Credit Card,Debit,Savings,Hyderabad,Groceries
+TXN_000368,USER_0049,2025-09-17,1214.05,INR,Metro Fuel,Credit Card,Debit,Savings,Bengaluru,Fuel
+TXN_000369,USER_0050,2025-09-05,1774.21,INR,Apollo Pharmacy,Debit Card,Debit,Savings,Chennai,Healthcare
+TXN_000370,USER_0030,2025-10-01,1966.46,INR,BigBasket,UPI,Debit,Wallet,Hyderabad,Groceries
+TXN_000371,USER_0038,2025-09-05,1796.98,INR,Apollo Pharmacy,Debit Card,Debit,Credit Card,Chennai,Healthcare
+TXN_000372,USER_0004,2025-10-08,1271.37,INR,Metro Fuel,UPI,Debit,Wallet,Bengaluru,Fuel
+TXN_000373,USER_0001,2025-09-03,2597.65,INR,Amazon,Credit Card,Debit,Savings,Delhi,E-commerce
+TXN_000374,USER_0008,2025-09-23,4143.9,INR,Reliance Smart,Credit Card,Debit,Savings,Chennai,Groceries
+TXN_000375,USER_0029,2025-10-07,1470.55,INR,Swiggy,Credit Card,Debit,Savings,Hyderabad,Dining
+TXN_000376,USER_0039,2025-10-07,4717.7,INR,Swiggy,UPI,Debit,Savings,Hyderabad,Dining
+TXN_000377,USER_0003,2025-09-10,4379.35,INR,Croma,Credit Card,Debit,Credit Card,Chennai,Electronics
+TXN_000378,USER_0032,2025-09-10,892.64,INR,Uber,UPI,Debit,Savings,Chennai,Transport
+TXN_000379,USER_0010,2025-09-19,3952.75,INR,Reliance Smart,Debit Card,Debit,Credit Card,Chennai,Groceries
+TXN_000380,USER_0010,2025-09-17,2915.48,INR,Zomato,UPI,Debit,Savings,Pune,Dining
+TXN_000381,USER_0019,2025-09-21,2876.22,INR,Uber,Debit Card,Debit,Credit Card,Chennai,Transport
+TXN_000382,USER_0046,2025-09-14,2016.11,INR,Croma,UPI,Debit,Wallet,Chennai,Electronics
+TXN_000383,USER_0034,2025-09-09,2555.65,INR,Myntra,Debit Card,Debit,Savings,Pune,Clothing
+TXN_000384,USER_0033,2025-09-01,2046.18,INR,Reliance Smart,Credit Card,Debit,Credit Card,Chennai,Groceries
+TXN_000385,USER_0023,2025-09-13,2744.69,INR,BigBasket,Debit Card,Debit,Wallet,Hyderabad,Groceries
+TXN_000386,USER_0028,2025-09-04,3176.96,INR,Apollo Pharmacy,Credit Card,Debit,Savings,Chennai,Healthcare
+TXN_000387,USER_0032,2025-09-01,3404.09,INR,Zomato,Credit Card,Debit,Savings,Pune,Dining
+TXN_000388,USER_0050,2025-10-10,2709.16,INR,Reliance Smart,Debit Card,Debit,Savings,Chennai,Groceries
+TXN_000389,USER_0007,2025-10-02,3634.97,INR,Metro Fuel,UPI,Debit,Credit Card,Bengaluru,Fuel
+TXN_000390,USER_0029,2025-10-04,792.26,INR,Myntra,UPI,Debit,Credit Card,Pune,Clothing
+TXN_000391,USER_0008,2025-09-28,1138.71,INR,Metro Fuel,Wallet,Debit,Wallet,Bengaluru,Fuel
+TXN_000392,USER_0001,2025-10-01,4111.8,INR,Swiggy,UPI,Debit,Credit Card,Hyderabad,Dining
+TXN_000393,USER_0003,2025-09-08,1680.39,INR,Swiggy,Wallet,Debit,Credit Card,Hyderabad,Dining
+TXN_000394,USER_0024,2025-10-09,212.18,INR,Uber,UPI,Debit,Savings,Chennai,Transport
+TXN_000395,USER_0023,2025-09-26,853.58,INR,BigBasket,UPI,Debit,Savings,Hyderabad,Groceries
+TXN_000396,USER_0008,2025-10-04,1195.71,INR,Zomato,Credit Card,Debit,Savings,Pune,Dining
+TXN_000397,USER_0047,2025-09-03,4790.88,INR,Flipkart,Wallet,Debit,Savings,Hyderabad,E-commerce
+TXN_000398,USER_0037,2025-09-12,2907.9,INR,Myntra,UPI,Debit,Savings,Pune,Clothing
+TXN_000399,USER_0003,2025-09-01,4670.38,INR,Myntra,Wallet,Debit,Savings,Pune,Clothing
+TXN_000400,USER_0033,2025-10-14,2918.3,INR,Reliance Smart,Credit Card,Debit,Savings,Chennai,Groceries
+TXN_000401,USER_0028,2025-09-05,2448.84,INR,Uber,Credit Card,Debit,Wallet,Chennai,Transport
+TXN_000402,USER_0047,2025-09-30,1637.27,INR,Swiggy,Wallet,Debit,Wallet,Hyderabad,Dining
+TXN_000403,USER_0008,2025-09-30,3071.22,INR,Uber,Credit Card,Debit,Wallet,Chennai,Transport
+TXN_000404,USER_0034,2025-09-17,782.07,INR,Apollo Pharmacy,Debit Card,Debit,Wallet,Chennai,Healthcare
+TXN_000405,USER_0035,2025-09-23,4501.48,INR,Reliance Smart,Debit Card,Debit,Savings,Chennai,Groceries
+TXN_000406,USER_0032,2025-09-15,4163.73,INR,Reliance Smart,Credit Card,Debit,Wallet,Chennai,Groceries
+TXN_000407,USER_0024,2025-10-07,1655.9,INR,Zomato,Debit Card,Debit,Savings,Pune,Dining
+TXN_000408,USER_0014,2025-09-21,4768.71,INR,BigBasket,UPI,Debit,Wallet,Hyderabad,Groceries
+TXN_000409,USER_0032,2025-09-14,4143.48,INR,Croma,Wallet,Debit,Credit Card,Chennai,Electronics
+TXN_000410,USER_0046,2025-09-02,3364.9,INR,Amazon,UPI,Debit,Wallet,Delhi,E-commerce
+TXN_000411,USER_0043,2025-09-11,696.63,INR,Croma,Wallet,Debit,Wallet,Chennai,Electronics
+TXN_000412,USER_0016,2025-10-09,2443.35,INR,Ola,Credit Card,Debit,Savings,Pune,Transport
+TXN_000413,USER_0004,2025-10-08,2579.93,INR,Ola,UPI,Debit,Wallet,Pune,Transport
+TXN_000414,USER_0037,2025-10-04,1239.5,INR,Reliance Smart,Credit Card,Debit,Credit Card,Chennai,Groceries
+TXN_000415,USER_0021,2025-10-08,491.83,INR,Uber,Credit Card,Debit,Savings,Chennai,Transport
+TXN_000416,USER_0014,2025-10-04,3905.95,INR,Apollo Pharmacy,Wallet,Debit,Savings,Chennai,Healthcare
+TXN_000417,USER_0031,2025-09-18,697.97,INR,Zomato,Wallet,Debit,Wallet,Pune,Dining
+TXN_000418,USER_0048,2025-09-30,3012.02,INR,Flipkart,Wallet,Debit,Savings,Hyderabad,E-commerce
+TXN_000419,USER_0018,2025-09-15,4688.6,INR,Ola,UPI,Debit,Savings,Pune,Transport
+TXN_000420,USER_0007,2025-09-27,4392.92,INR,Zomato,Debit Card,Debit,Savings,Pune,Dining
+TXN_000421,USER_0010,2025-10-04,1460.99,INR,Reliance Smart,Wallet,Debit,Savings,Chennai,Groceries
+TXN_000422,USER_0007,2025-10-08,4272.1,INR,BigBasket,Wallet,Debit,Savings,Hyderabad,Groceries
+TXN_000423,USER_0033,2025-10-03,101.63,INR,Metro Fuel,UPI,Debit,Savings,Bengaluru,Fuel
+TXN_000424,USER_0023,2025-09-24,186.67,INR,Croma,Wallet,Debit,Credit Card,Chennai,Electronics
+TXN_000425,USER_0021,2025-09-15,3052.51,INR,Apollo Pharmacy,UPI,Debit,Wallet,Chennai,Healthcare
+TXN_000426,USER_0019,2025-09-30,1887.51,INR,Swiggy,Credit Card,Debit,Credit Card,Hyderabad,Dining
+TXN_000427,USER_0048,2025-10-12,1993.66,INR,Zomato,Wallet,Debit,Savings,Pune,Dining
+TXN_000428,USER_0019,2025-09-17,2865.76,INR,BigBasket,Wallet,Debit,Savings,Hyderabad,Groceries
+TXN_000429,USER_0036,2025-09-05,1039.73,INR,Flipkart,Credit Card,Debit,Wallet,Hyderabad,E-commerce
+TXN_000430,USER_0029,2025-09-29,1137.6,INR,Amazon,Credit Card,Debit,Credit Card,Delhi,E-commerce
+TXN_000431,USER_0018,2025-09-04,2474.55,INR,Croma,Credit Card,Debit,Wallet,Chennai,Electronics
+TXN_000432,USER_0002,2025-09-10,3795.84,INR,Swiggy,Wallet,Debit,Credit Card,Hyderabad,Dining
+TXN_000433,USER_0001,2025-09-17,3135.54,INR,Croma,Debit Card,Debit,Savings,Chennai,Electronics
+TXN_000434,USER_0047,2025-09-10,1557.04,INR,Reliance Smart,Debit Card,Debit,Wallet,Chennai,Groceries
+TXN_000435,USER_0005,2025-09-17,2208.65,INR,Amazon,Debit Card,Debit,Wallet,Delhi,E-commerce
+TXN_000436,USER_0020,2025-09-20,936.26,INR,Croma,Wallet,Debit,Savings,Chennai,Electronics
+TXN_000437,USER_0011,2025-09-24,465.69,INR,Flipkart,Credit Card,Debit,Wallet,Hyderabad,E-commerce
+TXN_000438,USER_0042,2025-09-05,3935.21,INR,BigBasket,Wallet,Debit,Credit Card,Hyderabad,Groceries
+TXN_000439,USER_0002,2025-10-04,1400.4,INR,Ola,Credit Card,Debit,Credit Card,Pune,Transport
+TXN_000440,USER_0003,2025-09-06,971.06,INR,Amazon,Wallet,Debit,Credit Card,Delhi,E-commerce
+TXN_000441,USER_0023,2025-09-02,3488.93,INR,Reliance Smart,Wallet,Debit,Credit Card,Chennai,Groceries
+TXN_000442,USER_0012,2025-09-13,3128.45,INR,Swiggy,Credit Card,Debit,Savings,Hyderabad,Dining
+TXN_000443,USER_0020,2025-10-13,3202.63,INR,Uber,Debit Card,Debit,Wallet,Chennai,Transport
+TXN_000444,USER_0005,2025-10-13,1221.58,INR,Myntra,Credit Card,Debit,Credit Card,Pune,Clothing
+TXN_000445,USER_0037,2025-09-11,1239.96,INR,Zomato,UPI,Debit,Savings,Pune,Dining
+TXN_000446,USER_0038,2025-09-23,1181.93,INR,Croma,UPI,Debit,Wallet,Chennai,Electronics
+TXN_000447,USER_0030,2025-09-16,951.39,INR,Ola,Credit Card,Debit,Wallet,Pune,Transport
+TXN_000448,USER_0009,2025-10-01,3313.05,INR,Amazon,Wallet,Debit,Savings,Delhi,E-commerce
+TXN_000449,USER_0034,2025-09-11,4255.28,INR,Croma,UPI,Debit,Savings,Chennai,Electronics
+TXN_000450,USER_0044,2025-09-16,3649.16,INR,Metro Fuel,UPI,Debit,Credit Card,Bengaluru,Fuel
+TXN_000451,USER_0035,2025-09-08,3981.26,INR,Zomato,Wallet,Debit,Wallet,Pune,Dining
+TXN_000452,USER_0022,2025-09-04,2083.51,INR,Uber,Wallet,Debit,Wallet,Chennai,Transport
+TXN_000453,USER_0044,2025-10-10,3304.97,INR,Flipkart,Debit Card,Debit,Savings,Hyderabad,E-commerce
+TXN_000454,USER_0024,2025-09-04,1835.76,INR,Myntra,Wallet,Debit,Wallet,Pune,Clothing
+TXN_000455,USER_0017,2025-09-25,2674.97,INR,BigBasket,Credit Card,Debit,Credit Card,Hyderabad,Groceries
+TXN_000456,USER_0010,2025-09-03,2460.01,INR,Croma,Credit Card,Debit,Wallet,Chennai,Electronics
+TXN_000457,USER_0030,2025-10-02,966.75,INR,Uber,Debit Card,Debit,Savings,Chennai,Transport
+TXN_000458,USER_0046,2025-09-03,1996.69,INR,Uber,UPI,Debit,Savings,Chennai,Transport
+TXN_000459,USER_0023,2025-09-27,4822.73,INR,Flipkart,UPI,Debit,Credit Card,Hyderabad,E-commerce
+TXN_000460,USER_0032,2025-09-29,1318.04,INR,Apollo Pharmacy,Wallet,Debit,Credit Card,Chennai,Healthcare
+TXN_000461,USER_0017,2025-10-02,755.64,INR,Flipkart,Credit Card,Debit,Wallet,Hyderabad,E-commerce
+TXN_000462,USER_0050,2025-09-19,2151.05,INR,Croma,UPI,Debit,Wallet,Chennai,Electronics
+TXN_000463,USER_0017,2025-09-21,3972.65,INR,Apollo Pharmacy,Debit Card,Debit,Savings,Chennai,Healthcare
+TXN_000464,USER_0014,2025-09-05,2952.53,INR,Apollo Pharmacy,Debit Card,Debit,Credit Card,Chennai,Healthcare
+TXN_000465,USER_0009,2025-09-18,3436.78,INR,Ola,Credit Card,Debit,Credit Card,Pune,Transport
+TXN_000466,USER_0040,2025-09-28,1029.5,INR,Ola,Debit Card,Debit,Credit Card,Pune,Transport
+TXN_000467,USER_0002,2025-10-12,3132.85,INR,Swiggy,Debit Card,Debit,Wallet,Hyderabad,Dining
+TXN_000468,USER_0045,2025-09-22,1685.15,INR,Amazon,Credit Card,Debit,Credit Card,Delhi,E-commerce
+TXN_000469,USER_0025,2025-09-21,4188.09,INR,Amazon,Wallet,Debit,Savings,Delhi,E-commerce
+TXN_000470,USER_0039,2025-09-06,3183.56,INR,Reliance Smart,Wallet,Debit,Savings,Chennai,Groceries
+TXN_000471,USER_0009,2025-09-01,1074.4,INR,BigBasket,Debit Card,Debit,Wallet,Hyderabad,Groceries
+TXN_000472,USER_0022,2025-09-05,416.62,INR,Amazon,Wallet,Debit,Wallet,Delhi,E-commerce
+TXN_000473,USER_0043,2025-10-11,308.9,INR,Ola,Wallet,Debit,Credit Card,Pune,Transport
+TXN_000474,USER_0046,2025-09-12,1919.9,INR,Swiggy,Debit Card,Debit,Wallet,Hyderabad,Dining
+TXN_000475,USER_0004,2025-09-26,1402.67,INR,Swiggy,Wallet,Debit,Savings,Hyderabad,Dining
+TXN_000476,USER_0026,2025-10-04,3265.84,INR,Apollo Pharmacy,Debit Card,Debit,Credit Card,Chennai,Healthcare
+TXN_000477,USER_0029,2025-09-14,2546.74,INR,Reliance Smart,UPI,Debit,Savings,Chennai,Groceries
+TXN_000478,USER_0045,2025-09-26,1403.49,INR,Flipkart,Credit Card,Debit,Credit Card,Hyderabad,E-commerce
+TXN_000479,USER_0034,2025-09-27,831.27,INR,BigBasket,Credit Card,Debit,Wallet,Hyderabad,Groceries
+TXN_000480,USER_0023,2025-09-09,723.28,INR,Croma,Wallet,Debit,Credit Card,Chennai,Electronics
+TXN_000481,USER_0037,2025-09-26,4336.84,INR,Apollo Pharmacy,Wallet,Debit,Credit Card,Chennai,Healthcare
+TXN_000482,USER_0011,2025-09-22,1293.04,INR,Flipkart,Wallet,Debit,Savings,Hyderabad,E-commerce
+TXN_000483,USER_0006,2025-09-30,3293.38,INR,Amazon,Credit Card,Debit,Savings,Delhi,E-commerce
+TXN_000484,USER_0018,2025-10-13,4072.36,INR,Reliance Smart,UPI,Debit,Credit Card,Chennai,Groceries
+TXN_000485,USER_0021,2025-09-17,3109.0,INR,Apollo Pharmacy,UPI,Debit,Wallet,Chennai,Healthcare
+TXN_000486,USER_0042,2025-09-26,4311.87,INR,Zomato,Credit Card,Debit,Wallet,Pune,Dining
+TXN_000487,USER_0036,2025-10-06,2022.73,INR,Amazon,UPI,Debit,Savings,Delhi,E-commerce
+TXN_000488,USER_0041,2025-09-01,4785.49,INR,Flipkart,Credit Card,Debit,Wallet,Hyderabad,E-commerce
+TXN_000489,USER_0038,2025-09-08,752.41,INR,BigBasket,UPI,Debit,Savings,Hyderabad,Groceries
+TXN_000490,USER_0034,2025-10-05,600.53,INR,Croma,Debit Card,Debit,Wallet,Chennai,Electronics
+TXN_000491,USER_0017,2025-09-15,3327.59,INR,Flipkart,Debit Card,Debit,Credit Card,Hyderabad,E-commerce
+TXN_000492,USER_0037,2025-09-22,4719.87,INR,Apollo Pharmacy,Credit Card,Debit,Savings,Chennai,Healthcare
+TXN_000493,USER_0025,2025-09-14,4063.53,INR,Apollo Pharmacy,UPI,Debit,Savings,Chennai,Healthcare
+TXN_000494,USER_0038,2025-09-26,474.44,INR,Croma,Wallet,Debit,Credit Card,Chennai,Electronics
+TXN_000495,USER_0012,2025-09-28,1468.9,INR,Uber,UPI,Debit,Savings,Chennai,Transport
+TXN_000496,USER_0023,2025-09-23,4658.56,INR,BigBasket,Debit Card,Debit,Wallet,Hyderabad,Groceries
+TXN_000497,USER_0042,2025-09-14,1339.99,INR,Metro Fuel,Debit Card,Debit,Wallet,Bengaluru,Fuel
+TXN_000498,USER_0022,2025-09-24,3927.74,INR,Amazon,UPI,Debit,Savings,Delhi,E-commerce
+TXN_000499,USER_0021,2025-09-02,4143.15,INR,Swiggy,UPI,Debit,Wallet,Hyderabad,Dining
+TXN_000500,USER_0027,2025-09-26,2527.72,INR,Croma,Wallet,Debit,Savings,Chennai,Electronics

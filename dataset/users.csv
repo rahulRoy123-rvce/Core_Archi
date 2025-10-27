@@ -1,0 +1,51 @@
+user_id,age_group,income_bracket,occupation_type,education_level,city,household_size,marital_status
+USER_0001,35-44,10-15L,Teacher,Graduate,Delhi,3,Single
+USER_0002,45-54,5-10L,Teacher,Postgraduate,Mumbai,2,Married
+USER_0003,18-24,10-15L,Doctor,Postgraduate,Hyderabad,5,Single
+USER_0004,35-44,>15L,Teacher,Undergraduate,Bengaluru,4,Single
+USER_0005,35-44,10-15L,Teacher,Postgraduate,Pune,2,Single
+USER_0006,45-54,>15L,Designer,Undergraduate,Bengaluru,4,Single
+USER_0007,18-24,>15L,Doctor,Postgraduate,Bengaluru,3,Single
+USER_0008,18-24,<5L,Designer,Graduate,Bengaluru,3,Single
+USER_0009,35-44,10-15L,Designer,Postgraduate,Delhi,1,Married
+USER_0010,25-34,<5L,Doctor,Undergraduate,Pune,5,Married
+USER_0011,35-44,10-15L,Software Engineer,Undergraduate,Bengaluru,4,Single
+USER_0012,35-44,10-15L,Designer,Graduate,Hyderabad,2,Married
+USER_0013,35-44,<5L,Entrepreneur,Postgraduate,Chennai,3,Married
+USER_0014,35-44,<5L,Entrepreneur,Postgraduate,Bengaluru,1,Married
+USER_0015,45-54,10-15L,Teacher,Graduate,Delhi,1,Married
+USER_0016,18-24,5-10L,Entrepreneur,Postgraduate,Pune,4,Single
+USER_0017,45-54,>15L,Teacher,Postgraduate,Delhi,3,Married
+USER_0018,45-54,<5L,Software Engineer,Undergraduate,Bengaluru,5,Married
+USER_0019,45-54,>15L,Doctor,Postgraduate,Pune,3,Single
+USER_0020,35-44,5-10L,Doctor,Postgraduate,Chennai,4,Single
+USER_0021,25-34,5-10L,Doctor,Graduate,Bengaluru,4,Married
+USER_0022,18-24,5-10L,Entrepreneur,Graduate,Delhi,3,Married
+USER_0023,25-34,<5L,Software Engineer,Undergraduate,Mumbai,4,Married
+USER_0024,45-54,5-10L,Entrepreneur,Postgraduate,Hyderabad,3,Married
+USER_0025,45-54,<5L,Entrepreneur,Postgraduate,Delhi,2,Married
+USER_0026,25-34,5-10L,Software Engineer,Postgraduate,Pune,3,Married
+USER_0027,25-34,>15L,Software Engineer,Undergraduate,Bengaluru,3,Single
+USER_0028,25-34,>15L,Software Engineer,Undergraduate,Hyderabad,4,Married
+USER_0029,45-54,10-15L,Software Engineer,Graduate,Bengaluru,4,Married
+USER_0030,45-54,>15L,Doctor,Undergraduate,Pune,1,Single
+USER_0031,18-24,10-15L,Consultant,Postgraduate,Bengaluru,1,Single
+USER_0032,18-24,>15L,Consultant,Postgraduate,Mumbai,2,Single
+USER_0033,45-54,<5L,Software Engineer,Undergraduate,Hyderabad,1,Single
+USER_0034,25-34,>15L,Consultant,Postgraduate,Hyderabad,3,Married
+USER_0035,25-34,10-15L,Consultant,Postgraduate,Pune,4,Married
+USER_0036,18-24,10-15L,Software Engineer,Undergraduate,Mumbai,1,Married
+USER_0037,45-54,5-10L,Consultant,Undergraduate,Delhi,1,Married
+USER_0038,18-24,<5L,Entrepreneur,Postgraduate,Bengaluru,2,Married
+USER_0039,18-24,>15L,Teacher,Postgraduate,Chennai,2,Married
+USER_0040,35-44,5-10L,Teacher,Postgraduate,Bengaluru,3,Single
+USER_0041,35-44,>15L,Software Engineer,Graduate,Bengaluru,4,Married
+USER_0042,35-44,>15L,Doctor,Graduate,Delhi,2,Single
+USER_0043,25-34,5-10L,Software Engineer,Graduate,Bengaluru,1,Single
+USER_0044,45-54,5-10L,Doctor,Undergraduate,Mumbai,4,Married
+USER_0045,45-54,5-10L,Teacher,Graduate,Mumbai,4,Single
+USER_0046,45-54,5-10L,Software Engineer,Undergraduate,Hyderabad,1,Married
+USER_0047,45-54,5-10L,Designer,Undergraduate,Pune,2,Single
+USER_0048,35-44,>15L,Entrepreneur,Graduate,Chennai,1,Married
+USER_0049,25-34,5-10L,Consultant,Graduate,Bengaluru,4,Single
+USER_0050,25-34,<5L,Doctor,Graduate,Bengaluru,5,Married

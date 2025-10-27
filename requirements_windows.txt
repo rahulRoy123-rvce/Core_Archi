@@ -1,0 +1,24 @@
+# Windows-friendly requirements (pre-built wheels available)
+
+# Core Dependencies - these should install without C++ compiler
+fastapi
+uvicorn
+pydantic
+python-dotenv
+
+# Database
+sqlalchemy
+
+# Basic computation
+numpy
+pandas
+
+# Utilities
+httpx
+
+# Note: Install these separately if needed
+# cryptography
+# pycryptodome
+
+
+

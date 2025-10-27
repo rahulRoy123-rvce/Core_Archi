@@ -1,0 +1,24 @@
+# Core Dependencies
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+python-dotenv==1.0.0
+
+# Database
+sqlalchemy==2.0.23
+alembic==1.13.0
+
+# ML/DL
+tensorflow>=2.15.0
+numpy>=1.24.3
+pandas>=2.1.3
+scikit-learn>=1.3.2
+
+# Federated Learning & Privacy
+cryptography==41.0.7
+pycryptodome==3.19.0
+
+# Utilities
+python-multipart==0.0.6
+httpx==0.25.2
+
